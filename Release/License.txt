@@ -1,0 +1,11 @@
+React Native UI Components Showcase
+
+Copyright (c) 2026 Dnyanesh Lele
+
+All Rights Reserved.
+
+This project and its source code are provided for educational and commercial use by the purchaser only.
+
+Redistribution, resale, sublicensing, or sharing of the source code without explicit permission from the author is prohibited.
+
+The author retains all ownership rights to this project.
